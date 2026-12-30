@@ -1,0 +1,23 @@
+﻿{
+    "WallpaperRepo":  "https://github.com/dharmx/walls.git",
+    "WallpaperRoot":  "D:\\Wallpapers",
+    "DesktopSlideshow":  {
+                             "IntervalMs":  900000,
+                             "Shuffle":  1,
+                             "Fit":  "Fill"
+                         },
+    "LockScreenSlideshow":  {
+                                "SlideshowEnabled":  1,
+                                "SlideshowDuration":  900000,
+                                "DirectoryPath":  "D:\\Wallpapers\\All",
+                                "SpotlightEnabled":  0,
+                                "LockScreenTips":  0
+                            },
+    "Personalization":  {
+                            "EnableTransparency":  1,
+                            "ColorPrevalence":  1,
+                            "AppsUseLightTheme":  0,
+                            "SystemUsesLightTheme":  0,
+                            "AutoColorization":  1
+                        }
+}

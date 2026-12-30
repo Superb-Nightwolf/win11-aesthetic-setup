@@ -1,0 +1,7 @@
+# Temporary / generated files
+*.log
+*.zip
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
